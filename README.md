@@ -4,9 +4,9 @@
 
 ### A passionate Cybersecurity & SOC Analyst Aspirant from Pakistan
 
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/YOUR_HANDLE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/x.com/nehakhatri1915)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com//in/nehakhatri1915)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehakhatri1915@gmail.com)
 
 </div>
 
@@ -18,7 +18,7 @@
 - 🌱 I’m currently learning **Threat Hunting, MITRE ATT&CK, Incident Response, and Network Forensics**
 - 🧪 I build hands-on **SOC Home Labs** simulating real-world attacks & detection
 - 💬 Ask me about **Wazuh SIEM, Wireshark, Linux, Virtual Labs, and Cyber Security Fundamentals**
-- 📫 How to reach me: **[YOUR_EMAIL]**
+- 📫 How to reach me: **nehakhatri1915@gmail.com**
 
 ---
 
